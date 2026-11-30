@@ -1,21 +1,21 @@
 {
   "currency": "INR",
-  "fetched": 1795816582,
+  "fetched": 1796023217,
   "gold_unit": "10g",
   "platinum_unit": "10g",
-  "published": 1795783200,
-  "rate_date": "27/11/2026",
+  "published": 1796020800,
+  "rate_date": "30/11/2026",
   "rates": {
-    "585": 73885.59,
-    "750": 94725.11,
-    "916": 115690.94,
-    "995": 125794.95,
-    "999": 126300.15,
-    "platinum999": 47740.0,
-    "silver999": 153277.5
+    "585": 73296.0,
+    "750": 93969.0,
+    "916": 114767.0,
+    "995": 124790.0,
+    "999": 125292.0,
+    "platinum999": 47670.0,
+    "silver999": 153850.0
   },
   "schema": 1,
-  "session": "PM",
+  "session": "AM",
   "silver_unit": "kg",
-  "source": "metals.dev"
+  "source": "IBJA-scrape"
 }
