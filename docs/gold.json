@@ -1,6 +1,6 @@
 {
   "currency": "INR",
-  "fetched": 1797340851,
+  "fetched": 1797389744,
   "gold_unit": "10g",
   "platinum_unit": "10g",
   "published": 1797338400,
@@ -12,7 +12,7 @@
     "995": 125187.38,
     "999": 125690.14,
     "platinum999": 46063.0,
-    "silver999": 148243.3
+    "silver999": 148244.9
   },
   "schema": 1,
   "session": "PM",
